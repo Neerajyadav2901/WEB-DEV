@@ -1,0 +1,11 @@
+#box{
+    background-color:pink ;
+     /* color: black;   control + slash for comment */
+}
+
+.heading{
+    color: red;
+}
+button{
+    background-color: green;
+}
